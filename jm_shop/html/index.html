@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bn_shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" class="hidden">
+        <div class="panel" role="dialog" aria-modal="true" aria-labelledby="shop-name">
+            <header class="topbar">
+                <div class="brand">
+                    <h1 id="shop-name">Laden</h1>
+                    <p class="brand-sub">
+                        <span id="shop-status" class="status"></span>
+                        <span id="shop-meta" class="meta"></span>
+                    </p>
+                </div>
+
+                <nav id="tabs" class="tabs hidden" aria-label="Bereiche"></nav>
+
+                <div class="wallet" aria-label="Dein Geld">
+                    <div class="wallet-item">
+                        <span>Bargeld</span>
+                        <strong id="wallet-cash">0,00 €</strong>
+                    </div>
+                    <div class="wallet-item">
+                        <span>Bankkonto</span>
+                        <strong id="wallet-bank">0,00 €</strong>
+                    </div>
+                </div>
+
+                <button id="btn-close" class="icon-btn" type="button" aria-label="Schließen (Esc)">
+                    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                        <path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </header>
+
+            <main id="content" class="content"></main>
+        </div>
+
+        <div id="modal-root"></div>
+        <div id="toasts" aria-live="polite"></div>
+    </div>
+
+    <!-- Anzeige während einer Lieferung. Läuft unabhängig vom Menü und braucht keinen Mausfokus. -->
+    <aside id="hud" class="hud hidden" aria-live="polite">
+        <h2 id="hud-title"></h2>
+        <p id="hud-step"></p>
+        <div id="hud-progress" class="hud-progress"></div>
+        <p id="hud-hint" class="hud-hint"></p>
+    </aside>
+
+    <div id="work" class="work hidden">
+        <span id="work-label"></span>
+        <div class="work-bar"><div id="work-fill"></div></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
