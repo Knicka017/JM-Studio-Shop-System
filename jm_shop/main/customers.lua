@@ -1,5 +1,0 @@
--- =============================================================================
---  bn_shop | main/customers.lua
---  Diese Datei wird nicht mehr geladen. NPC-Einnahmen laufen komplett
---  serverseitig und ohne sichtbare Pedes. Siehe server/customers.lua.
--- =============================================================================
